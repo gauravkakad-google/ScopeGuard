@@ -1,5 +1,5 @@
 # ScopeGuard — Stateless Zero-Dependency Python 3.12 GCS Review Portal
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
